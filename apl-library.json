@@ -1,20 +1,20 @@
 {
-  "name": "fastbloom_rs",
-  "package": "fastbloom_rs",
-  "version": "1.0.0",
-  "title": "مكتبة fastbloom_rs — مكتبة fastbloom_rs للغة APL للغة APL",
-  "description": "مكتبة fastbloom_rs للغة APL. كلمات عربية للغة APL تلف حزمة fastbloom_rs.",
-  "entry": "fastbloom_rs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastbloom_rs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastbloom_rs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastbloom_rs"
+ "name": "fastbloom_rs",
+ "package": "fastbloom_rs",
+ "version": "1.0.0",
+ "title": "مكتبة fastbloom_rs للغة APL",
+ "description": "مكتبة fastbloom_rs للغة APL. كلمات عربية للغة APL تلف حزمة fastbloom_rs.",
+ "entry": "fastbloom_rs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastbloom_rs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastbloom_rs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastbloom_rs"
 }
